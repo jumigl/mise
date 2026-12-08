@@ -30,7 +30,7 @@ export function ImportButton({ data, children, className = 'btn' }: { data: AppD
 
   return (
     <>
-      <input ref={input} type="file" accept=".json,application/json" multiple hidden onChange={(e) => onFiles(e.target.files)} />
+      <input ref={input} type="file" multiple hidden onChange={(e) => onFiles(e.target.files)} />
       <button className={className} onClick={() => input.current?.click()} disabled={busy}>
         {busy ? 'Loading…' : children}
       </button>
